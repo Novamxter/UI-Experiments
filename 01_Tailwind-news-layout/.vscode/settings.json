@@ -1,0 +1,10 @@
+{
+  "css.validate": false,
+  "tailwindCSS.includeLanguages": {
+    "plaintext": "css",
+    "css": "css"
+  },
+  "editor.quickSuggestions": {
+    "strings": true
+  },
+}

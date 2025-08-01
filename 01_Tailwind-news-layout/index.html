@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full scrollbar-hide">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./src/output.css" />
+    <title>Responsive Layout</title>
+  </head>
+  <body class="bg-gray-300 p-[7%] sm:p-[4%]">
+    <main class="max-w-[1042px] m-auto">
+      <div class="flex justify-center gap-4 flex-wrap ">
+        <div
+          class="p-[6%] bg-white rounded-2xl max-w-[580px] xs:grid xs:grid-cols-[auto_1fr] xs:gap-2 s:p-[4%] sm:max-w-[620px] xl:p-[2%]"
+        >
+          <img
+            src="./Images/plant.jpg"
+            alt=""
+            class="aspect-square w-full object-cover object-center xxs:aspect-auto rounded-2xl xs:h-full xs:max-w-[170px] xs:max-h-[230px] s:max-w-[200px] sm:max-w-[250px] sm:max-h-[210px] sm:row-span-2"
+          />
+          <div class="flex-1 px-2 py-2">
+            <h1
+              class="page-h1"
+            >
+              Green Plants are going to Extinct about 500 times faster than they
+              should, Study Finds
+            </h1>
+            <p class="leading-5 xs:text-[14px] xs:leading-[18px]">
+              If you are the sort of person who just can not keep a plant alive,
+              you are not alone according to a new study published June 10 in
+              the journal Nature..
+            </p>
+          </div>
+          <div
+            class="flex justify-end items-end xs:p-1 xs:col-span-2 sm:col-span-1"
+          >
+            <div
+              class="by-section xs:max-w-[300px] sm:max-w-none"
+            >
+              <img
+                src="./Images/profile1.jpg"
+                alt=""
+                class="h-10 w-10 rounded-full"
+              />
+              <div class="w-[70%]">
+                <h3 class="text-sm">Alexander Parkinson</h3>
+                <p class="text-xs">July 23, 2025</p>
+              </div>
+              <ion-icon
+                name="arrow-redo"
+                class="text-2xl rotate-[-20deg]"
+              ></ion-icon>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white p-4 rounded-2xl xs:min-w-[35%] xs:max-h-[250px] md:min-w-[15%]">
+          <ul class="flex flex-col gap-2 justify-between h-full">
+            <li class="li-container">
+              <div class="icon-box">
+                <ion-icon name="earth" class="icon-main-1"></ion-icon>
+              </div>
+              Global
+            </li>
+            <li class="li-container">
+              <div class="icon-box">
+                <ion-icon name="file-tray-full" class="icon-main-1"></ion-icon>
+              </div>
+              Business
+            </li>
+            <li class="li-container">
+              <div class="icon-box">
+                <ion-icon name="play" class="icon-main-1"></ion-icon>
+              </div>
+              Entertainment
+            </li>
+            <li class="li-container">
+              <div class="icon-box active-icon-box">
+                <ion-icon
+                  name="baseball"
+                  class="icon-main-1 active-icon-main-1"
+                ></ion-icon>
+              </div>
+              Sports
+            </li>
+            <li class="li-container">
+              <div class="icon-box">
+                <ion-icon name="fitness" class="icon-main-1"></ion-icon>
+              </div>
+              Health
+            </li>
+          </ul>
+        </div>
+
+        <div class="bg-white p-4 rounded-2xl grid grid-cols-[auto_1fr] gap-2 xs:grid-cols-1 xs:max-w-[55%] lg:max-w-[24%] lg:max-h-[354px]">
+          <img
+            src="./Images/coffee.jpg"
+            alt=""
+            class="w-full object-cover object-center min-h-[120px] rounded-2xl aspect-square max-h-[160px] xs:max-h-[165px] xs:aspect-auto"
+          />
+
+          <h1 class="page-h1">
+            How to make the perfect morning coffee, according to Science
+          </h1>
+          <div
+            class="by-section col-span-2 xs:col-span-1"
+          >
+            <img
+              src="./Images/profile2.jpg"
+              alt=""
+              class="h-10 w-10 rounded-full"
+            />
+            <div class="w-[70%]">
+              <h3 class="text-sm">Tara Gibson</h3>
+              <p class="text-xs">May 2, 2025</p>
+            </div>
+            <ion-icon
+              name="arrow-redo"
+              class="text-2xl rotate-[-20deg]"
+            ></ion-icon>
+          </div>
+        </div>
+        <div class="flex flex-col gap-4 w-full sm:max-w-[670px] lg:max-w-[530px]">
+          <div class="flex flex-col items-end gap-4 s:flex-row">
+            <div class="bg-white p-4 rounded-2xl w-full s:max-w-[56%] md:max-w-[59%] lg:max-w-[300px]">
+              <div class="flex items-center">
+                <input
+                  type="text"
+                  placeholder="Search for articles"
+                  class="bg-gray-100 px-5 py-[10px] rounded-[7px] w-full placeholder:text-sm "
+                />
+                <button class="p-[10px] bg-blue-500 flex rounded-[8px]">
+                  <ion-icon
+                    name="search"
+                    class="text-2xl text-white"
+                  ></ion-icon>
+                </button>
+              </div>
+              <ul class="flex justify-between text-[14px] mt-2">
+                <li class="text-xs">#Politics</li>
+                <li class="text-xs">#Science</li>
+                <li class="text-xs">#Movies</li>
+                <li class="text-xs">#Technology</li>
+              </ul>
+            </div>
+            <div class="bg-white p-3 rounded-2xl flex gap-2 grow xxs:w-auto lg:max-w-[214px]">
+              <img
+                src="./Images/building.jpg"
+                alt=""
+                class="max-w-[110px] h-[80px] w-full rounded-[10px] object-cover object-center"
+              />
+              <div class="flex flex-col justify-between">
+                <ion-icon
+                  name="play-circle-outline"
+                  class="text-lg text-blue-600"
+                ></ion-icon>
+                <p class="text-sm font-medium">An Inspiring Short Film</p>
+                <p class="flex items-center gap-1">
+                  <ion-icon name="eye" class="text-sm"></ion-icon
+                  ><span class="text-[12px]">80,989</span>
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="flex flex-wrap gap-4">
+            <div class="w-full bg-white p-4 rounded-2xl flex gap-3 xs:max-w-[380px] s:max-w-[400px] lg:max-w-[350px] xl:max-w-[377px]">
+              <img
+                src="./Images/person.jpg"
+                alt=""
+                class="h-[100px] aspect-square rounded-[10px] object-cover object-center max-h-[150px] xxs:h-full lg:max-h-[170px]"
+              />
+              <div class="w-full flex flex-col justify-between">
+                <h1 class="text-lg font-medium">Alex Morrison</h1>
+                <p class="text-[12px]">Senior Journalist</p>
+                <div
+                  class="flex justify-between bg-gray-200 px-3 py-2 rounded-[10px] mt-2 mb-3"
+                >
+                  <p class="flex flex-col text-[10px]">
+                    Articles<span class="text-[18px] font-medium -mt-1"
+                      >34</span
+                    >
+                  </p>
+                  <p class="flex flex-col text-[10px]">
+                    Followers<span class="text-[18px] font-medium -mt-1"
+                      >980</span
+                    >
+                  </p>
+                  <p class="flex flex-col text-[10px]">
+                    Rating<span class="text-[18px] font-medium -mt-1">8.9</span>
+                  </p>
+                </div>
+                <div class="buttons flex justify-between">
+                  <button
+                    class="border-[1px] border-gray-400 rounded-[3px] text-[14px] font-medium text-blue-900 w-[49%] py-1"
+                  >
+                    Chat
+                  </button>
+                  <button
+                    class="bg-blue-500 text-white rounded-[3px] text-[14px] w-[49%] py-1"
+                  >
+                    Follow
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="flex gap-3 items-center xs:max-w-[380px] s:max-w-[400px] sm:gap-0 sm:flex-col sm:w-[150px] sm:grow xl:max-w-[137px]">
+              <div class="prev-next p-4 gap-5 flex  justify-evenly items-center sm:w-full grow xl:w-auto">
+                <div
+                  class="prev h-[50px] aspect-square bg-white flex justify-center items-center rounded-full"
+                >
+                  <ion-icon
+                    name="chevron-back-outline"
+                    class="text-2xl text-gray-500"
+                  ></ion-icon>
+                </div>
+                <div
+                  class="next h-[50px] aspect-square bg-white flex justify-center items-center rounded-full"
+                >
+                  <ion-icon
+                    name="chevron-forward-outline"
+                    class="text-2xl text-gray-500"
+                  ></ion-icon>
+                </div>
+              </div>
+              <div class="bg-white p-5 rounded-2xl flex flex-wrap gap-1 xl:max-w-[160px]">
+                <button
+                  class="px-2 py-0.5 text-[12px] bg-gray-200 rounded-[4px] text-blue-900"
+                >
+                  Donald Trump
+                </button>
+                <button
+                  class="px-2 py-0.5 text-[12px] bg-gray-200 rounded-[4px] text-blue-900"
+                >
+                  USA
+                </button>
+                <button
+                  class="px-2 py-0.5 text-[12px] bg-gray-200 rounded-[4px] text-blue-500 border-[1px] border-blue-500"
+                >
+                  Politics
+                </button>
+                <button
+                  class="px-2 py-0.5 text-[12px] bg-gray-200 rounded-[4px] text-blue-900"
+                >
+                  2020
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Ionicons CDN -->
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.2.2/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.2.2/dist/ionicons/ionicons.js"
+    ></script>
+  </body>
+</html>
